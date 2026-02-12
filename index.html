@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Valentine’s Day Jana </title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hearts" aria-hidden="true"></div>
+
+  <!-- Controls (music, hearts toggle) -->
+  <div class="controls" aria-hidden="false">
+    <button id="musicBtn" aria-pressed="false">Play Music</button>
+    <button id="muteBtn" aria-pressed="false">Mute</button>
+    <button id="toggleHeartsBtn" aria-pressed="false">Pause Hearts</button>
+  </div>
+
+  <!-- Landing Section -->
+  <section class="landing">
+    <h1>Happy Valentine’s Day Jana </h1>
+    <div class="typewriter" aria-live="polite"><span id="typewriter"></span></div>
+    <p class="subtext">Even miles apart, my heart is always with you.</p>
+    <button id="startBtn">Open</button>
+  </section>
+
+  <!-- Photo Section -->
+  <section class="photo reveal">
+    <h2></h2>
+    <div class="photo-wrap">
+      <img id="heroPhoto" src="images/photo.jpg" alt="A photo for you" />
+      <p class="caption"></p>
+    </div>
+  </section>
+
+  <!-- Love Letter -->
+  <section class="letter reveal">
+    <h2>My Love,</h2>
+    <p>
+      You are my peace, my happiness, and my greatest blessing. Every day I thank Allah for bringing you into my life. Being yours is the most beautiful part of my life.
+    </p>
+    <p>
+      Happy Valentine’s Day, my everything. ❤️
+    </p>
+    <p>
+      Forever yours.
+    </p>
+  </section>
+
+  <!-- Timeline -->
+  <section class="timeline reveal">
+    <h2>Our Story</h2>
+    <ul class="timeline-list">
+      <li class="timeline-item" tabindex="0" role="button" aria-pressed="false">
+        <div class="ti-title"><strong>The Day We Met</strong></div>
+        <div class="ti-summary">Everything changed the moment our paths crossed.</div>
+        <div class="ti-details">I remember your laugh, the way you looked at me — simple, perfect. From that day I started imagining a life with you.</div>
+      </li>
+
+      <li class="timeline-item" tabindex="0" role="button" aria-pressed="false">
+        <div class="ti-title"><strong>The First "I Love You"</strong></div>
+        <div class="ti-summary">A small moment that changed everything.</div>
+        <div class="ti-details">Saying "I love you" felt like finally speaking the truth we both carried. It was tender and full of hope.</div>
+      </li>
+
+      <li class="timeline-item" tabindex="0" role="button" aria-pressed="false">
+        <div class="ti-title"><strong>Today</strong></div>
+        <div class="ti-summary">Still choosing you, always.</div>
+        <div class="ti-details">Distance or time can't change this: you're my person. Every day I find new reasons to love you more.</div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Final Message -->
+  <section class="final reveal">
+    <h2>You Are My Forever </h2>
+    <p>
+      This distance is temporary.  
+      What we have is permanent.
+    </p>
+  </section>
+
+  <script src="script.js"></script>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+  <audio id="bgMusic" src="audio/music.mp3" loop preload="auto"></audio>
+</body>
+</html>
